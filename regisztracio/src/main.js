@@ -36,7 +36,18 @@ document.querySelector("#app").innerHTML = `
 
   <footer class="border-top py-3 mt-5">
     <div class="container text-center small text-muted">
-      Készítette: Braun Roland
+      Készítette: Dóczi Dominik
     </div>
   </footer>
 `;
+
+
+const form = document.getElementById("registerForm");
+const successMessage = document.getElementById("successMessage");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  form.reset(); 
+  successMessage.classList.remove("d-none");
+});
